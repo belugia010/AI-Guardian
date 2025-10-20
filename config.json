@@ -1,0 +1,8 @@
+{
+    "version": "0.1",
+    "ai_name": "Guardian",
+    "developer": "Dhiksip",
+    "description": "AI Guardian v0.1 - Sistem pertahanan siber cerdas dengan kemampuan belajar adaptif.",
+    "log_file": "logs/system.log"
+}
+
